@@ -1,0 +1,6 @@
+{
+  "name": "Infinity One",
+  "description": "Fitness, nutrición y longevidad sostenible. Construye fuerza, energía y bienestar diario con ciencia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
